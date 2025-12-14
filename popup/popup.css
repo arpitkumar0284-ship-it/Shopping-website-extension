@@ -1,0 +1,119 @@
+body {
+  width: 350px;       /* popup width */
+  min-height: 450px;  /* popup height */
+  font-family: Arial, sans-serif;
+  padding: 15px;
+  box-sizing: border-box;
+  background-color: #f2f2f2;
+}
+
+
+
+input {
+  width: 100%;
+  padding: 6px;
+  margin-bottom: 10px;
+  align-items: center;
+  justify-content: center;
+}
+
+button {
+  width: 100%;
+  padding: 6px;
+  background-color: #2874f0;
+  color: white;
+  border: none;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+}
+
+button:hover {
+  background-color: #0b5ed7;
+}
+
+.logo {
+  width: 30px;   /* width of the logo */
+  height: 30px;  /* height of the logo */
+  vertical-align: middle;  /* align with text */
+  margin-right: 5px;  /* space between logo and text */
+  align-items: center;
+  justify-content: center;
+}
+.price-card {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 8px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  background-color: #f9f9f9;
+  align-items: center;
+  justify-content: center;
+}
+
+.price-card img.logo {
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+  align-items: center;
+  justify-content: center;
+}
+
+.price-card div {
+  flex-grow: 1;
+}
+
+.buyBtn {
+  padding: 4px 8px;
+  background-color: #2874f0;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.buyBtn:hover {
+  background-color: #0b5ed7;
+}
+
+
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  align-items: center;
+  justify-content: center;
+}
+
+#productName {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
+}
+
+#compareBtn {
+  width: 100%;
+  padding: 8px;
+  background-color: #2874f0;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  align-items: center;
+  justify-content: center;
+}
+
+#compareBtn:hover {
+  background-color: #0b5ed7;
+}
+
+#loading {
+  font-style: italic;
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Price Comparison</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    
+
+  <h2>Price Comparison</h2>
+
+  <input type="text" id="productName" placeholder="Enter product name">
+  <button id="compareBtn">Compare Prices</button>
+
+  <div id="loading" style="display:none; text-align:center; margin-top:10px;">
+  <p>Comparing prices...</p>
+  </div>
+
+
+  <div id="result" style="display:none; margin-top:10px;">
+    <div class="price-card" id="amazonCard">
+      <img src="../assets/amazon.png" alt="Amazon" class="logo">
+      <div>
+        <p><strong>Amazon</strong></p>
+        <p>Price: <span id="amazonPrice">--</span></p>
+        <button class="buyBtn">Go to Amazon</button>
+      </div>
+    </div>
+
+    <div class="price-card" id="flipkartCard">
+      <img src="../assets/flipkart.png" alt="Flipkart" class="logo">
+      <div>
+        <p><strong>Flipkart</strong></p>
+        <p>Price: <span id="flipkartPrice">--</span></p>
+        <button class="buyBtn">Go to Flipkart</button>
+      </div>
+    </div>
+  </div>
+
+  <p id="errorMsg" style="color:red; display:none; text-align:center; margin-top:5px;">
+    Product not found! Try a valid product.
+  </p>
+  
+
+  <script src="popup.js"></script>
+</body>
+</html>
